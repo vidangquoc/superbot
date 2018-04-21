@@ -1,0 +1,9 @@
+﻿SuperBot/bin
+
+SuperBot/obj
+
+SuperBot/*.TMP
+
+.vs
+
+SuperBot/Logs.txt
